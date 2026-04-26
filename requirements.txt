@@ -1,9 +1,4 @@
-# HemaScoreCard Tournament Extractor Requirements
-# Install with: pip3 install -r requirements.txt
-
-# HTTP requests library for fetching web pages
 requests>=2.31.0
-# TQDM for progress bars
 tqdm
-# BeautifulSoup for more robust HTML parsing
 beautifulsoup4
+matplotlib

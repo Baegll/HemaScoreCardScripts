@@ -5,8 +5,8 @@ from typing import Dict, List, Tuple, Set
 from dataclasses import dataclass, field
 
 GOLD_BONUS = 10
-SILVER_BONUS = 6
-BRONZE_BONUS = 4
+SILVER_BONUS = 5
+BRONZE_BONUS = 2
 
 @dataclass
 class FighterStats:
